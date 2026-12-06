@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ihale-asistani"
+version = "0.1.0"
+description = "Excel unit price proposal schedule automation"
+requires-python = ">=3.13"
+readme = "README.md"
+license = "MIT"
+dependencies = [
+    "chromadb>=1.5.9",
+    "defusedxml>=0.7.1",
+    "openpyxl>=3.1.5",
+    "pandas>=2.2.3",
+    "pydantic>=2.7.0",
+    "streamlit>=1.40.0",
+]
+
+[tool.setuptools]
+py-modules = ["app", "database", "ingestion", "main", "schedule", "schema"]
